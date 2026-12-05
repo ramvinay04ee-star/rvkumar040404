@@ -766,28 +766,41 @@ button,.upload-photos{min-height:44px;touch-action:manipulation}.music-toggle,.s
    Only the decorative purple-heart orbit is hidden. */
 #welcome .hero-orbit { display: none !important; }
 #welcome .jyoti-photo-wrap {
-  width: clamp(170px, 34vw, 230px);
-  height: clamp(205px, 39vw, 275px);
-  margin: 8px auto 18px;
+  width: clamp(175px, 38vw, 245px);
+  height: clamp(225px, 48vw, 315px);
+  margin: 12px auto 22px;
+  padding: 5px;
   overflow: hidden;
-  border-radius: 48% 48% 42% 42%;
-  border: 4px solid #f4c5df;
-  outline: 2px solid rgba(218, 176, 242, .75);
-  outline-offset: 5px;
-  background: #2b1026;
-  box-shadow: 0 12px 34px rgba(0,0,0,.32), 0 0 28px rgba(238,145,202,.22);
+
+  border-radius: 26px;
+  border: 2px solid #e9c477;
+
+  background: linear-gradient(
+    145deg,
+    #fff3d6,
+    #e8b9d4,
+    #fff0cc
+  );
+   box-shadow:
+    0 0 0 4px rgba(255,255,255,.16),
+    0 12px 32px rgba(0,0,0,.35),
+    0 0 28px rgba(232,185,212,.28);
 }
 #welcome .jyoti-welcome-photo {
-  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 28%;
+  display: block;
+
+  object-fit: contain;
+  object-position: center;
+
+  border-radius: 20px;
+  background: #2b1026;
 }
 @media (max-width: 600px) {
   #welcome .jyoti-photo-wrap {
-    width: 158px;
-    height: 195px;
-    margin: 5px auto 16px;
+    width: 165px;
+    height: 215px;
+    margin: 8px auto 18px;
   }
 }
