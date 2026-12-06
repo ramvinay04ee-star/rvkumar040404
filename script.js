@@ -970,7 +970,7 @@ async function switchMusicForScreen(screenId) {
   birthdayMusic.pause();
   birthdayMusic.src = nextTrack;
   birthdayMusic.currentTime = 0;
-  birthdayMusic.loop = screenId === "browser" || screenId === "finale";
+  birthdayMusic.loop = screenId === "browser" || screenId === "finale" || screenId === "cake";
   currentScreenMusic = nextTrack;
   try {
     await birthdayMusic.play();
