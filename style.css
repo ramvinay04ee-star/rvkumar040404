@@ -804,3 +804,47 @@ button,.upload-photos{min-height:44px;touch-action:manipulation}.music-toggle,.s
     margin: 8px auto 18px;
   }
 }
+
+
+/* ===== Birthday Intro: Real Photo Instead of Cartoon ===== */
+
+#birthdayIntro .jyoti-special-photo {
+  width: min(92%, 490px);
+  height: auto;
+  aspect-ratio: 3 / 2;
+  margin: 10px auto 12px;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 5px;
+
+  border: 2px solid #f3c77d;
+
+  background: linear-gradient(
+    135deg,
+    #fff0d2,
+    #e8a9d0,
+    #fff0d2
+  );
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,.35),
+    0 0 24px rgba(255,170,215,.28);
+}
+
+#birthdayIntro .jyoti-special-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 17px;
+}
+
+@media (max-width: 600px) {
+  #birthdayIntro .jyoti-special-photo {
+    width: 94%;
+    aspect-ratio: 3 / 2;
+    margin: 6px auto 10px;
+  }
+}
+
